@@ -14,8 +14,8 @@ class OfflineBusScheduleRepository(
     override suspend fun delete(item: BusSchedule) =
         busScheduleDao.delete(item)
 
-    override fun getBusSchedule(stopName: String): Flow<List<BusSchedule>> =
-        busScheduleDao.getBusSchedule(stopName)
+    override fun getBusSchedules(stopName: String): Flow<List<BusSchedule>> =
+        busScheduleDao.getBusSchedules(stopName)
 
     override fun getAllBusSchedules(): Flow<List<BusSchedule>> =
         busScheduleDao.getAllBusSchedules()

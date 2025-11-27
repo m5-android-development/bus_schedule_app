@@ -9,7 +9,7 @@ interface BusScheduleRepository {
 
     suspend fun delete(item: BusSchedule)
 
-    fun getBusSchedule(stopName: String): Flow<List<BusSchedule>>
+    fun getBusSchedules(stopName: String): Flow<List<BusSchedule>>
 
     fun getAllBusSchedules(): Flow<List<BusSchedule>>
 }

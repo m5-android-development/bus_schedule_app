@@ -34,8 +34,8 @@ class BusScheduleViewModel(
         busScheduleRepository.getAllBusSchedules()
 
     // Get example bus schedule by stop
-    fun getScheduleFor(stopName: String): Flow<List<BusSchedule>> =
-        busScheduleRepository.getBusSchedule(stopName)
+    fun getSchedulesFor(stopName: String): Flow<List<BusSchedule>> =
+        busScheduleRepository.getBusSchedules(stopName)
 
     companion object {
         val factory : ViewModelProvider.Factory = viewModelFactory {

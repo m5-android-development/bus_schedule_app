@@ -20,7 +20,7 @@ interface BusScheduleDao{
     suspend fun delete(item: BusSchedule)
 
     @Query("SELECT * FROM Schedule WHERE stop_name = :stopName")
-    fun getBusSchedule(stopName: String): Flow<List<BusSchedule>>
+    fun getBusSchedules(stopName: String): Flow<List<BusSchedule>>
 
     @Query("SELECT * FROM Schedule ORDER BY arrival_time ASC")
     fun getAllBusSchedules(): Flow<List<BusSchedule>>
